@@ -43,3 +43,18 @@ The model was evaluated using:
 
 ## Author
 Divyadarshini V
+
+## Model Results
+
+The Random Forest model achieved an accuracy of 81.62% 
+on the test dataset.
+
+### Confusion Matrix
+
+![Confusion Matrix](outputs/confusion_matrix.png)
+
+### Model Performance
+- Total Images: 27,558
+- Model: Random Forest Classifier
+- Accuracy: 81.62%
+- Classes: Parasitized and Uninfected
